@@ -1,0 +1,16 @@
+{
+  "playwright.reuseBrowser": true,
+  "playwright.showTrace": true,
+  "editor.formatOnSave": true,
+  "files.exclude": {
+    "node_modules": true,
+    "test-results": true,
+    "playwright-report": true,
+    "a11y-reports": false
+  },
+  "search.exclude": {
+    "node_modules": true,
+    "playwright-report": true,
+    "test-results": true
+  }
+}

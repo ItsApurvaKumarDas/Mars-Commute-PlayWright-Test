@@ -1,0 +1,22 @@
+{
+  "name": "marscommuter-playwright",
+  "version": "1.0.0",
+  "description": "Automation testing suite for Deque University's 'Mars Commuter' demo (dequeuniversity.com/demo/mars), a page explicitly built by Deque (creators of axe-core) to demonstrate common accessibility errors. Built with Playwright and Node.js using the Page Object Model (POM), including a dedicated accessibility-scan module.",
+  "scripts": {
+    "test": "playwright test",
+    "test:functional": "playwright test tests/functional",
+    "test:a11y": "playwright test tests/accessibility",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "automation", "testing", "qa", "e2e", "pom", "accessibility", "axe-core"],
+  "author": "Apurva Kumar Das",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@axe-core/playwright": "^4.10.0"
+  }
+}
